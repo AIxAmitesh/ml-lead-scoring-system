@@ -1,6 +1,6 @@
-# ML-Based Lead Scoring & Action System
+# 🤖 ML-Based Lead Scoring & Action System
 
-## Overview
+## 📌 Overview
 
 This project demonstrates a simple machine learning system designed for SaaS platforms like KeaBuilder. It improves lead handling by analyzing incoming lead messages, classifying them based on intent, and triggering appropriate actions.
 
@@ -8,7 +8,7 @@ The goal is to apply practical ML concepts in a real-world product scenario with
 
 ---
 
-## Problem
+## 🎯 Problem
 
 Funnel platforms receive different types of leads:
 - High-intent buyers
@@ -19,7 +19,7 @@ Manually identifying and prioritizing these leads is inefficient and leads to mi
 
 ---
 
-## Solution
+## 💡 Solution
 
 This system:
 - Extracts features from lead messages
@@ -31,13 +31,13 @@ This system:
 
 ---
 
-## System Flow
+## ⚙️ System Flow
 
 Lead Message → Feature Extraction → ML Model → Prediction → Action
 
 ---
 
-## ML Approach
+## 🧠 ML Approach
 
 ### Feature Engineering
 
@@ -61,20 +61,20 @@ Reason:
 
 ---
 
-## Sample Input
+## 📥 Sample Input
 
 "I want pricing urgently"
 
 ---
 
-## Sample Output
+## 📤 Sample Output
 
 Prediction: High  
 Action: Immediate sales follow-up  
 
 ---
 
-## Automation Logic
+## 🤖 Automation Logic
 
 - High → Immediate sales response  
 - Medium → Add to nurture campaign  
@@ -82,7 +82,7 @@ Action: Immediate sales follow-up
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - Python  
 - pandas  
@@ -90,7 +90,7 @@ Action: Immediate sales follow-up
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ml-lead-scoring/
 │── main.py  
@@ -101,7 +101,7 @@ ml-lead-scoring/
 
 ---
 
-## How to Run
+## ▶️ How to Run
 
 1. Create virtual environment:
 python3 -m venv venv  
@@ -115,7 +115,7 @@ python main.py
 
 ---
 
-## Key Decisions & Trade-offs
+## ⚖️ Key Decisions & Trade-offs
 
 ### Why ML instead of LLM?
 - Faster and cheaper  
@@ -128,7 +128,7 @@ python main.py
 
 ---
 
-## Future Improvements
+## 🚀 Future Improvements
 
 - Expand dataset for better accuracy  
 - Use NLP techniques (TF-IDF, embeddings)  
@@ -138,16 +138,18 @@ python main.py
 
 ---
 
-## Demo
+## 🎥 Demo
+
+video link : https://www.loom.com/share/2b04bcdc7e954f4e830f4fa520db6697
 
 A Loom video explains:
 - System design  
-- Feature engineering  
+- Feature engineering               
 - Model choice  
 - Trade-offs  
 
 ---
 
-## Conclusion
+## ✅ Conclusion
 
 This project shows how simple machine learning techniques can be applied to real-world SaaS workflows to automate lead prioritization and improve efficiency.
